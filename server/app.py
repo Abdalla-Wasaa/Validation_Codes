@@ -115,6 +115,17 @@ receipts = {
                                                     "ward": "",
                                                     "zone": ""
                                                 },
+        "MSX9SHMH2G9": {
+                                                            "code": "MSX9SHMH2G9",
+                                                            "description": "RIVER SAND CESS-TSUNZA LUTSANGANI Payment reference's MPESA - UL2DT43HG9",
+                                                            "document_date": "2026-12-02 11:40:35",
+                                                            "generated_by": "JEFFA JEFFA",
+                                                            "amount": "623200.00",
+                                                            "issued_to": "RIVER SAND CESS-TSUNZA LUTSANGANI Payment reference's MPESA - UL2DT43HG9",
+                                                            "sub_county": "",
+                                                            "ward": "",
+                                                            "zone": ""
+                                                        },
 }
 
 @app.route("/api/validate/<code>")
