@@ -21,7 +21,7 @@ receipts = {
         "description": "PHARMACY RECEIPT - SALE",
         "document_date": "2026-06-17 12:15:00",
         "generated_by": "LATE NIGHT CHEMIST",
-        "amount": "1500.00",
+        "amount": "15000.00",
         "issued_to": "Customer: John Doe",
         "sub_county": "Kwale",
         "ward": "Ward 5",
