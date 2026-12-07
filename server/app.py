@@ -137,6 +137,17 @@ receipts = {
                                                                     "ward": "",
                                                                     "zone": ""
                                                                 },
+        "MSX8SNLDTF3": {
+                                                                            "code": "MSX8SNLDTF3",
+                                                                            "description": "Quarry Dust Cess Gandi to TOA Payment reference's MPESA - ULE4DT3HF3",
+                                                                            "document_date": "2026-12-04 14:40:35",
+                                                                            "generated_by": "JEFFA JEFFA",
+                                                                            "amount": "192000.00",
+                                                                            "issued_to": "Quarry Dust Cess Gandi to TOA Payment reference's MPESA - ULE4DT3HF3",
+                                                                            "sub_county": "",
+                                                                            "ward": "",
+                                                                            "zone": ""
+                                                                        },
 }
 
 @app.route("/api/validate/<code>")
