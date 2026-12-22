@@ -148,6 +148,17 @@ receipts = {
                                                                             "ward": "",
                                                                             "zone": ""
                                                                         },
+        "MSX8SNLDTF4": {
+                                                                            "code": "MSX8SNLDTF4",
+                                                                            "description": "RIVER SAND CESS-TSUNZA LUTSANGAN Payment reference's MPESA - ULME775GF4",
+                                                                            "document_date": "2026-12-22 14:40:35",
+                                                                            "generated_by": "JEFFA JEFFA",
+                                                                            "amount": "1232800.00",
+                                                                            "issued_to": "RIVER SAND CESS-TSUNZA LUTSANGAN Payment reference's MPESA - ULME775GF4",
+                                                                            "sub_county": "",
+                                                                            "ward": "",
+                                                                            "zone": ""
+                                                                        },
 }
 
 @app.route("/api/validate/<code>")
