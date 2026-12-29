@@ -161,11 +161,11 @@ receipts = {
                                                                         },
         "MSX8SNLDTF5": {
                                                                                     "code": "MSX8SNLDTF5",
-                                                                                    "description": "100 Trips-Cess for Marrum Extraction from gwesheni site Kwale County for the period 1st to 28th December 2026 MPESA-ULTE80J8G",
+                                                                                    "description": "100 Trips-Cess for Marrum Extraction from gwesheni site Kwale County for the period 1st to 28th December 2026 MPESA-ULTKO8B808",
                                                                                     "document_date": "2026-12-28 11:40:35",
                                                                                     "generated_by": "JEFFA JEFFA",
                                                                                     "amount": "100000.00",
-                                                                                    "issued_to": "100 Trips-Cess for Marrum Extraction from gwesheni site Kwale County for the period 1st to 28th December 2026 MPESA-ULTE80J8G",
+                                                                                    "issued_to": "100 Trips-Cess for Marrum Extraction from gwesheni site Kwale County for the period 1st to 28th December 2026 MPESA-ULTKO8B808",
                                                                                     "sub_county": "",
                                                                                     "ward": "",
                                                                                     "zone": ""
